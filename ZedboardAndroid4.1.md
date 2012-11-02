@@ -8,9 +8,13 @@
     source ./build/envsetup.sh
     lunch zedboard-userdebug
 
-# Build Android
+# Build Android and install to the SD card in /media/sdcard
 
     make -j32
+    cp out/target/product/zedboard/system.img /media/sdcard
+    cp out/target/product/zedboard/userdata.img /media/sdcard
+    # pad ramdisk.img with zeros to make it 256K bytes
+    cat out/target/product/zedboard/ramdisk.img /dev/zero | dd of=/media/sdcard/ramdisk8M.image.gz bs=1k count=256
 
 # Build and install the kernel to /media/sdcard
 
@@ -19,13 +23,6 @@
     cp arch/arm/boot/zImage /media/sdcard
     cp arch/arm/boot/devicetree*.dtb /media/sdcard
     popd
-
-# Install Android to SD card in /media/sdcard
-
-    cp out/target/product/zedboard/system.img /media/sdcard
-    cp out/target/product/zedboard/userdata.img /media/sdcard
-    # pad ramdisk.img with zeros to make it 256K bytes
-    cat out/target/product/zedboard/ramdisk.img /dev/zero | dd of=/media/sdcard/ramdisk8M.image.gz bs=1k count=256
 
 # Install the bitstream
 
