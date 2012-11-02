@@ -12,14 +12,13 @@
 
     make -j32
 
-# Build the kernel
+# Build and install the kernel to /media/sdcard
 
     pushd device/xilinx/kernel
     ## follow the instructions at https://github.com/cambridgehackers/device_xilinx_kernel/wiki/ZedboardKernel
-    
-## install the kernel to /media/sdcard
     cp arch/arm/boot/zImage /media/sdcard
     cp arch/arm/boot/devicetree*.dtb /media/sdcard
+    popd
 
 # Install Android to SD card in /media/sdcard
 
