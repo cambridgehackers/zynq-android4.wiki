@@ -1,6 +1,7 @@
 # Fetch the sources
 
-    repo init -u git://github.com/cambridgehackers/zedboard_manifests.git -b jb
+    ## choose xylon.xml instead of default.xml for the xylon ZGPU-ZED_120919 reference design
+    repo init -u git://github.com/cambridgehackers/zedboard_manifests.git -b jb -m default.xml
     repo sync
 
 # Configure the build
