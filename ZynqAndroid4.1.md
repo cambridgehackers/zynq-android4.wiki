@@ -1,3 +1,7 @@
+# Tools
+    http://source.android.com/source/using-repo.html
+
+
 # Fetch the sources
 
     ## choose xylon.xml instead of default.xml for the xylon ZGPU-ZED_120919 reference design
