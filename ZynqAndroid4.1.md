@@ -1,5 +1,5 @@
 # Tools
-    http://source.android.com/source/using-repo.html
+   * http://source.android.com/source/using-repo.html
 
 
 # Fetch the sources
