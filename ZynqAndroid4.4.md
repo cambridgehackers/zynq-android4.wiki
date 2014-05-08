@@ -7,7 +7,7 @@
     export PATH=~/bin:$PATH
 
 # Fetch the sources
-    repo init -u git://github.com/cambridgehackers/zynq-android4.git -b android-4.4 -m default.xml
+    repo init -u git://github.com/cambridgehackers/zynq-android4.git -b android-4.4
     repo sync
 
 # Configure the build
